@@ -32,3 +32,8 @@
 .v6 .choice-row.is-selected .qty .plus { width: 34px; }
 .v6 .choice-row .quantity-value { min-width: 18px; font-size: 14px; }
 .v6 #edit-order { width: auto; min-height: 36px; padding: 7px 13px; font-size: 13px; }
+
+/* V6.3: compact date selection on the welcome screen. */
+.v6 .start-form label[for="start-date"]{display:block;margin:8px 0 4px;}
+.v6 #start-date{display:block;width:100%;min-width:0;min-height:44px;color:#19372d;background:#fff;}
+@media(max-width:650px){.v6 .river-scene{height:clamp(70px,14svh,125px);}.v6 .welcome-page .welcome-copy{padding:12px;}.v6 .start-form .btn{margin-top:8px;}.v6 .welcome-note{margin-top:8px;}}
