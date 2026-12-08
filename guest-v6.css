@@ -20,3 +20,15 @@
 @media(max-width:1000px){.v6 .meal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.v6 .shell{padding-inline:12px}.v6 .menu-main{padding-top:8px}.v6 .hotel-brand img{width:37px;height:37px}.v6 .hotel-brand strong{font-size:18px}.v6 .welcome-page{grid-template-columns:1fr;margin-bottom:8px;border-radius:14px}.v6 .river-scene{min-height:0;height:clamp(86px,20svh,155px)}.v6 .scene-caption{font-size:15px;padding:24px 12px 8px}.v6 .welcome-page .welcome-copy{padding:14px}.v6 .welcome-page h1{font-size:25px;letter-spacing:-.4px;margin:0 0 9px}.v6 .start-form .btn{min-height:46px}.v6 .welcome-note{margin-top:10px;padding:8px 10px}.v6 .meal-grid{grid-template-columns:1fr;gap:10px}.v6 .meal-card-head{flex-direction:row;align-items:center;padding:9px;gap:11px}.v6 .meal-cover{width:108px!important;height:88px!important;border-radius:9px}.v6 .meal-title{padding:0}.v6 .meal-title h3{font-size:18px}.v6 .choice-row .qty button{min-height:44px}.v6 .meal-tabs button{min-height:42px;padding-inline:12px}.v6 .mobile-cart,.v6 .preview-action{gap:8px}.v6 .mobile-cart .btn,.v6 .preview-action .btn{font-size:13px;padding:9px 12px}.v6 .mobile-summary strong,.v6 .preview-action strong{font-size:18px}.v6 .footer{font-size:12px}.v6 .preview-panel,.v6 .checkout-form{padding:14px}}
 @media(max-height:490px) and (max-width:650px){.v6 .river-scene{height:76px}.v6 .welcome-page .welcome-copy{padding:10px}.v6 .welcome-page h1{font-size:22px}.v6 .welcome-note{font-size:11px}.v6 .mobile-cart,.v6 .preview-action{bottom:calc(70px + env(safe-area-inset-bottom,0px))}}
+
+/* V6.1: one in-flow checkout button on order preview, no floating duplicate. */
+.v6 #preview-page{padding-bottom:calc(var(--badge-clearance, 88px) + env(safe-area-inset-bottom,0px));}
+.v6[data-stage="3"] .footer{padding-bottom:20px;}
+
+/* V6.2: compact food add and quantity controls, without changing checkout actions. */
+.v6 .choice-row .qty { gap: 4px; }
+.v6 .choice-row .qty button { width: 34px; height: 34px; min-height: 34px; padding: 0; font-size: 18px; border-radius: 7px; line-height: 1; }
+.v6 .choice-row:not(.is-selected) .qty .plus { width: auto; min-width: 58px; height: 34px; min-height: 34px; padding: 0 9px; font-size: 13px; white-space: nowrap; }
+.v6 .choice-row.is-selected .qty .plus { width: 34px; }
+.v6 .choice-row .quantity-value { min-width: 18px; font-size: 14px; }
+.v6 #edit-order { width: auto; min-height: 36px; padding: 7px 13px; font-size: 13px; }
