@@ -1,7 +1,7 @@
 const cfg=window.MENU_CONFIG;
 const configured=Boolean(cfg && /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/i.test(cfg.supabaseUrl) && !cfg.supabaseUrl.includes('YOUR-PROJECT') && cfg.supabaseKey && !cfg.supabaseKey.startsWith('YOUR-'));
 const db=configured && window.supabase ? window.supabase.createClient(cfg.supabaseUrl,cfg.supabaseKey):null;
-const categories=['Breakfast','Lunch','Dinner','Drinks','Snacks'];
+const categories=['Breakfast','Lunch','Dinner','Drinks','Snacks','Dessert'];
 const $=id=>document.getElementById(id);
 const money=n=>'Rs. '+Number(n).toLocaleString('en-LK',{maximumFractionDigits:2});
 function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
